@@ -68,7 +68,7 @@ export function Dashboard() {
           className="flex items-center gap-2 rounded-full border border-line px-3 py-1.5 text-sm"
         >
           <span
-            className={`h-2 w-2 rounded-full ${live ? "animate-pulse bg-green-500" : "bg-gray-400"}`}
+            className={`h-2 w-2 rounded-full ${live ? "bg-green-500" : "bg-gray-400"}`}
           />
           {live ? "실시간" : "일시정지"}
         </button>
